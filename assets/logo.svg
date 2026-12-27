@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">FlightDeck MSFS 2024 Menu UI</title>
+  <rect width="128" height="128" rx="27" fill="#0a1b2b"/>
+  <rect x="1.5" y="1.5" width="125" height="125" rx="25.5" fill="none" stroke="#24465f" stroke-width="3"/>
+  <path fill="#2392bd" d="M16 58h24l8 5-3 4H16zM61 83l4-3 5 8v24h-9z"/>
+  <path fill="#f3fbff" d="M108 20c-5-5-16 1-23 8L70 43l-42-9-9 9 34 18-14 16-15-1-7 7 18 10z"/>
+  <path fill="#73dcff" d="M108 20c5 5-1 16-8 23L85 58l9 42-9 9-18-34-16 14 1 15-7 7-10-18z"/>
+  <path fill="#73dcff" d="M14 109l12-12 5 5-12 12h-5z"/>
+</svg>
