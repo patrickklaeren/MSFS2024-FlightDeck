@@ -1,0 +1,31 @@
+# Release bundles and generated offline previews
+/dist/
+/*.zip
+/*.sha256
+/Preview.html
+/Preview.png
+/Settings.png
+
+# Local QA, captures and generated simulator packages
+/qa/
+/Community/
+/Community2024/
+/z-flight-deck-menu*/
+/Packages/
+**/preferences.js
+**/UserCfg.opt
+*.pck
+
+# Local dependencies, test output and developer settings
+node_modules/
+coverage/
+test-results/
+playwright-report/
+*.log
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
